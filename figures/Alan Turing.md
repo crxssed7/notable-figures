@@ -192,13 +192,9 @@ Turing invented a hybrid chess sport, earlier than chess boxing, referred to as 
 ## Porgy
 For Christmas 1934, the college graduate Turing asked his mother for a teddy bear, saying he never had one as a child. He received a Chad Valley teddy bear, which he named Porgy.
 
-In 1935, while the 22-year-old Turing supervised graduates in Cambridge's Trinity Hall, students sometimes returned to find that Turing had rigged Porgy to sit by the fireplace, in front of an open book supported by a ruler. Turing reportedly greeted them with, "Porgy is very studious this morning."
-
-Turing also employed Porgy as an audience to practise maths lectures.
+In 1935, while the 22-year-old Turing supervised graduates in Cambridge's Trinity Hall, students sometimes returned to find that Turing had rigged Porgy to sit by the fireplace, in front of an open book supported by a ruler. Turing reportedly greeted them with, "Porgy is very studious this morning." Turing also employed Porgy as an audience to practise maths lectures.
 
 In 1945, Turing sewed an outfit for the bear as a Christmas surprise for his niece, Shuna Turing, then 5 years of age. Shuna had just been gifted a new outfit for herself, consisting of a plaid skirt with red buttons. The following morning, she arose to find Porgy wearing the same outfit (crafted by Turing). This surprised Shuna enough to exclaim, "What a Christmas!". By 2012, Shuna Turing's memories and the corresponding bear was exhibited by the Bletchley Park museum.
-
-Circa 2010, the bear had its own Facebook page.
 
 Turing's relationship to Porgy was lampooned in the 2015 dramatic play Lovesong of the Electric Bear, in which Porgy was a protagonist.
 
