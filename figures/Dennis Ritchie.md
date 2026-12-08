@@ -60,6 +60,8 @@ Reflecting upon his death, a commentator compared the relative importance of Ste
 
 The Fedora 16 Linux distribution, which was released about a month after he died, was dedicated to his memory. FreeBSD 9.0, released January 12, 2012, was also dedicated in his memory.
 
+In addition to the operating system releases dedicated to the memory of Ritchie, the sixth International Workshop on Plan 9, held shortly after his death, over the days of October 20–21, 2011, would also be dedicated in his memory.
+
 Asteroid 294727 Dennisritchie, discovered by astronomers Tom Glinos and David H. Levy in 2008, was named in his memory. The official naming citation was published by the Minor Planet Center on 7 February 2012 (Minor Planet Circulars (M.P.C.) 78272).
 
 # Notable works
