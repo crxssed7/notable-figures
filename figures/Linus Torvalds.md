@@ -109,9 +109,9 @@ Nikkanen, Tuula (2000). The Linux story. Satku. ISBN 951-762-990-7.
 # See also
 Linus's law
 
-Tanenbaum–Torvalds debate
-
 List of pioneers in computer science
+
+Tanenbaum–Torvalds debate
 
 # Notes
 
